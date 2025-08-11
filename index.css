@@ -1,0 +1,81 @@
+body {
+    font-family: Karla, Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #1F2937;
+}
+#password-generator{
+    color: white;
+    margin: 115px 52px;
+}
+h1{
+    font-size: 40px;
+    letter-spacing: -0.025em;
+    padding: 0px;
+}
+#title-1{
+    margin-bottom: 0px;
+}
+#title-2{
+    margin-top: 0px;
+    color: #4ADF86;
+    margin-bottom: 10px;
+}
+
+/* Supporting text */
+
+#title-description{
+    font-family: Inter, Arial;
+    font-size: 20px;
+    margin-top: 0px;
+    color: #D5D4D8;
+    margin-bottom: 0px;
+}
+button {
+    margin-top: 51px;
+    font-size: 16px;
+    line-height: 24px;
+    font-family: Inter;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 9px 17px 9px 15px;
+
+    background: #10B981;
+    border-radius: 6px;
+    border: 0px none;
+    margin-bottom: 35px;
+}
+
+.horizontal-line{
+    border-top: 1px #2F3E53 solid;
+    padding: 0px;
+}
+
+#generated-space{
+    display: flex;
+    margin-top: 35px;
+}
+.password-space{
+    height: 39px;
+    width: 211px;
+    background-color: #273549;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #55F991;
+    font-size: 16px;
+    font-family: Inter;
+    padding: 3px 15px;
+}
+.password-space:hover{
+    background-color: #2F425E;
+}
+#password-one{
+    margin-right: 24px;
+}
+button:hover{
+    background-color: #13EBA3;
+}
